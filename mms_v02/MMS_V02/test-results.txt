@@ -1,0 +1,7 @@
+test_candidate (test_pdf.TestPDF.test_candidate) ... ok
+test_image_block (test_pdf.TestPDF.test_image_block) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.043s
+
+OK
